@@ -10,7 +10,6 @@ int main()
     int randomnumber = (rand() % 100) + 1;
     int no_of_guess = 0;
     int guessed;
-    // printf("Random Number : %d\n",randomnumber);
 
     do
     {
